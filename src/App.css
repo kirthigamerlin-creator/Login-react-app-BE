@@ -1,0 +1,48 @@
+html, body {
+    margin: 0;
+    height: 100%;
+}
+#root {
+    height: 100%;
+}
+#nexa-fancy{height: 100%;font-family:Inter,system-ui,sans-serif;min-height:610px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:0 24px;background:linear-gradient(125deg,#6226dd,#a238e9 38%,#ef4f9a 70%,#ff9b58);color:#292044;}
+#nexa-fancy *{box-sizing:border-box}
+#nexa-fancy .bubble{position:absolute;border-radius:50%;opacity:.65;animation:nf-float 8s ease-in-out infinite;pointer-events:none}
+#nexa-fancy .b1{width:220px;height:220px;top:-75px;left:-55px;background:linear-gradient(45deg,#5de4ff,#9d6dff)}
+#nexa-fancy .b2{width:260px;height:260px;right:-100px;bottom:-90px;background:linear-gradient(45deg,#ffdc78,#ff77b6);animation-delay:-3s}
+#nexa-fancy .b3{width:85px;height:85px;top:16%;right:15%;background:#ffffff66;animation-delay:-5s}
+#nexa-fancy .shell{width:min(100%,850px);display:grid;grid-template-columns:1fr 1fr;background:#ffffffeb;border:1px solid #ffffffa8;border-radius:28px;overflow:hidden;box-shadow:0 28px 80px #3b12665c;position:relative;animation:nf-enter .7s ease both}
+#nexa-fancy .art{background:linear-gradient(155deg,#682ee9,#a63bea 55%,#f96ba6);color:white;padding:40px 30px;display:flex;flex-direction:column;justify-content:space-between;min-height:510px;position:relative;overflow:hidden}
+#nexa-fancy .brand{font-size:26px;font-weight:850;letter-spacing:-1px}
+#nexa-fancy .brand span{color:#ffe07c}
+#nexa-fancy .art-content{position:relative;z-index:1}
+#nexa-fancy .art h2{font-size:34px;line-height:1.15;margin:0 0 15px;letter-spacing:-1px}
+#nexa-fancy .art p{font-size:14px;line-height:1.7;color:#f5eaff;margin:0}
+#nexa-fancy .art-circle{width:180px;height:180px;border:2px solid #ffffff80;border-radius:35%;position:absolute;top:95px;left:calc(50% - 90px);transform:rotate(-20deg);animation:nf-spin 18s linear infinite}
+#nexa-fancy .art-circle:after{content:"✦";font-size:90px;color:#ffe78a;position:absolute;top:29px;left:52px}
+#nexa-fancy .form-side{padding:44px 38px;display:flex;flex-direction:column;justify-content:center}
+#nexa-fancy .eyebrow{color:#9142dc;font-size:12px;font-weight:800;letter-spacing:2px}
+#nexa-fancy h3{font-size:28px;margin:10px 0 7px;letter-spacing:-.8px}
+#nexa-fancy .subtitle{color:#898197;font-size:13px;margin:0 0 28px}
+#nexa-fancy label{font-size:12px;font-weight:750;display:block;margin-bottom:8px}
+#nexa-fancy .field{margin-bottom:19px}
+#nexa-fancy input[type=email],#nexa-fancy input[type=password],#nexa-fancy input[type=text]{width:100%;padding:14px 13px;border:1.5px solid #e9e1f2;border-radius:12px;background:#faf8ff;font:inherit;font-size:13px;color:#292044;outline:none;transition:.2s}
+#nexa-fancy input:focus{border-color:#a34de8;box-shadow:0 0 0 4px #a34de81c}
+#nexa-fancy .password{position:relative}
+#nexa-fancy .password input{padding-right:65px}
+#nexa-fancy .show{position:absolute;right:9px;top:7px;border:0;background:none;color:#9142dc;padding:7px;cursor:pointer;font-size:12px}
+#nexa-fancy .submit{width:100%;padding:15px;border:0;border-radius:13px;color:white;font-weight:800;cursor:pointer;background:linear-gradient(100deg,#7a3bf0,#e445b5,#ff845d);box-shadow:0 9px 20px #d84ab54b;transition:transform .2s,box-shadow .2s}
+#nexa-fancy .submit:hover{transform:translateY(-3px);box-shadow:0 13px 25px #d84ab570}
+#nexa-fancy .error{color:#b52b64;font-size:14px; font-weight: bold;min-height:17px;text-align:center;margin-top:10px}
+#nexa-fancy .hidden{display:none!important}
+#nexa-fancy .dash{grid-column:1/-1;padding:42px;text-align:center;min-height:440px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#nexa-fancy .dash-icon{width:80px;height:80px;border-radius:25px;background:linear-gradient(135deg,#7a3bf0,#ff69a5);display:grid;place-items:center;color:white;font-size:42px;box-shadow:0 12px 30px #b544d64d}
+#nexa-fancy .dash p{color:#81788e;font-size:14px}
+#nexa-fancy .dash-panel{width:min(100%,400px);padding:22px;background:linear-gradient(110deg,#f1eaff,#fff0f7);border-radius:16px;margin:15px 0 24px;overflow-wrap:anywhere}
+#nexa-fancy .dash .submit{max-width:240px}
+@keyframes nf-float{50%{transform:translate(22px,-32px)}}
+@keyframes nf-enter{from{opacity:0;transform:translateY(25px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes nf-spin{to{transform:rotate(340deg)}}
+@media(max-width:650px){#nexa-fancy{padding:0 15px}#nexa-fancy .shell{grid-template-columns:1fr;max-width:420px}#nexa-fancy .art{min-height:165px;padding:25px}#nexa-fancy .art h2{font-size:24px;margin:14px 0 5px}#nexa-fancy .art p{font-size:12px}#nexa-fancy .art-circle{display:none}#nexa-fancy .form-side{padding:28px 25px}}
+@media(prefers-reduced-motion:reduce){#nexa-fancy .bubble,#nexa-fancy .shell,#nexa-fancy .art-circle{animation:none}}
+@media(prefers-color-scheme:dark){#nexa-fancy .shell{background:#fff}}
