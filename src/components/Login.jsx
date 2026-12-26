@@ -20,7 +20,7 @@ const Login = ({setShowLogin}) => {
     })
   }
 
-  const handleLogin = (e) => {
+  const handleLogin = async (e) => {
     e.preventDefault();
     setError('');
 
@@ -29,20 +29,20 @@ const Login = ({setShowLogin}) => {
       return;
     }
 
-    const loginDetails = axios.post(`${API_URL}/api/login`, {
-      email: formData.email,
-      password: formData.password
-    });
+      try {
+        const loginDetails = await axios.post(`${API_URL}/api/login`, {
+          email: formData.email,
+          password: formData.password
+        });
 
-    loginDetails.then((response) => {
-      if (response?.data?.success) {
-        navigate('/dashboard', {state: {user: response?.data?.user}});
-      } else {
-        setError("Invalid login credentials");
-      }
-    }).catch((error) => {
-      console.log(error);
-    });
+        if (response?.data?.success) {
+          navigate('/dashboard', {state: {user: response?.data?.user}});
+        } else {
+          setError("Invalid login credentials");
+        }
+    } catch {
+      setError("Invalid login credentials");
+    }
   };
 
   return (

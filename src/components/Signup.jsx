@@ -47,10 +47,10 @@ const Signup = ({ setShowLogin }) => {
             if (signupDetails?.data?.success) {
                 setShowLogin(true);
             } else {
-                setError("Signup failed");
+                setError("User already exists");
             }
         } catch {
-           setError("Signup failed");
+           setError("User already exists");
         };
     };
 
