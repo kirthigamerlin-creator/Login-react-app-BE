@@ -35,8 +35,8 @@ const Login = ({setShowLogin}) => {
           password: formData.password
         });
 
-        if (response?.data?.success) {
-          navigate('/dashboard', {state: {user: response?.data?.user}});
+        if (loginDetails?.data?.success) {
+          navigate('/dashboard', {state: {user: loginDetails?.data?.user}});
         } else {
           setError("Invalid login credentials");
         }
